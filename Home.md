@@ -32,24 +32,31 @@ Displays a searchable list of movies based on an iput key using OMDb API
  Response: String
 
 
-# NetworkService:
-OMDbMovieSearchHttpService 
+# NetworkLayer:
+
+## HttpClient
+
+ - fetchHttpData<T: Decodable>(from: URL, responseType: T.Type) async throws -> T?
+
+## OMDbMovieSearchHttpService 
+
  - getMovieList(searchKey: String) -> MovieSearchResponse
 
-HttpClient
- - fetchHttpData<T: Decodable>(from: URL, responseType: T.Type) async throws -> T?
+
 
 
 
 
 # Screen: MovieList
 
-Fuctional Feature: 
+## Fuctional Feature: 
+
 List Movies
 Search Movies based on key (default value = "Batman")
 
 
-Technical feature:
+## Technical feature:
+
 Pagination
 Refresh
 Loading Indicators
@@ -59,6 +66,7 @@ Tests
 # ViewModel: MovieListViewModel
 
 Data
+
 - movies: [Movie]
 - page: Int
 - totalResults: Int?
