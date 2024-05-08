@@ -1,6 +1,6 @@
-MovieListViewModelTests
+# MovieListViewModelTests
 
-- testMovieListSuccefulFetch
+## - testMovieListSuccefulFetch
 
  given: key
 
@@ -8,7 +8,7 @@ MovieListViewModelTests
 
  then: Successful Response
 
-- testIsMoreDataAvailable
+## - testIsMoreDataAvailable
 
 - testGetMoreData
 
