@@ -8,9 +8,23 @@
 
  then: Successful Response
 
-## - testIsMoreDataAvailable
+## - testIsMoreDataAvailableSuccess
 
-- testGetMoreData
+given: movies.count < totalItems
+
+ when: get isMoreDataAvailable
+
+ then: isMoreDataAvailable= true
+
+## - testIsMoreDataAvailableFailure
+
+given: movies.count >= totalItems
+
+ when: get isMoreDataAvailable
+
+ then: isMoreDataAvailable= false
+
+## - testGetMoreData
 
  given: isMoreDataAvailable = true
 
