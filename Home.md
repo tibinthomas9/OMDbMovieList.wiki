@@ -1,23 +1,34 @@
-Overview: Displays a searchable list of movies based on an iput key using OMDb API
+# Overview: 
+Displays a searchable list of movies based on an iput key using OMDb API
 
 
-Tech Stack: Swift, SwiftUI
-Architecture: MVVM
+# Tech Stack: Swift, SwiftUI
+# Architecture: MVVM
 
 # Model:
 
-Movie 
+## Movie 
+
  Attributes:
- Poster: String, 
+
+ Poster: String,
+ 
  Title: String, 
- Year: String
- imdbID: String 
+
+ Year: String,
+
+ imdbID: String,
+
  Type: String
 
-MovieSearchResponse
+## MovieSearchResponse
+
  Attributes:
- Search: [Movie]
- totalResults: String
+
+ Search: [Movie],
+
+ totalResults: String,
+
  Response: String
 
 
@@ -45,9 +56,7 @@ Loading Indicators
 Error Handling
 Tests
 
-# ViewModel
-
-MovieListViewModel
+# ViewModel: MovieListViewModel
 
 Data
 - movies: [Movie]
