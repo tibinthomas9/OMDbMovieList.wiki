@@ -21,7 +21,7 @@ MovieSearchResponse
  Response: String
 
 
-# NetworKService:
+# NetworkService:
 OMDbMovieSearchHttpService 
  - getMovieList(searchKey: String) -> MovieSearchResponse
 
@@ -46,10 +46,26 @@ Error Handling
 Tests
 
 # ViewModel
+
 MovieListViewModel
 
+Data
+- movies: [Movie]
+- page: Int
+- totalResults: Int?
+- searchKey: String = "Batman"
+- isMoreDataAvailable: Bool = True
+- service: OMDbMovieSearchService
 
- -getMovies
+
+
+
+
+
+
+Methods
+ - getMovies
+ - loadMoreData
 
 
 
