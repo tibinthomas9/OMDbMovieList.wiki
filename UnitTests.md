@@ -1,13 +1,19 @@
 MovieListViewModelTests
 
 - testMovieListSuccefulFetch
-// given: key
-// when: GetMoviesService
-// then: Successful Response
+
+ given: key
+
+ when: GetMoviesService
+
+ then: Successful Response
 
 - testIsMoreDataAvailable
 
 - testGetMoreData
-// given: isMoreDataAvailable = true
-// when: getMoreData
-// then: Should fetch new results
+
+ given: isMoreDataAvailable = true
+
+ when: getMoreData
+
+ then: Should fetch new results
