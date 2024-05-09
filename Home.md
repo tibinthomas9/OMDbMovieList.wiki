@@ -73,8 +73,9 @@ Data
 - searchKey: String = "Batman"
 - isMoreDataAvailable: Bool = True
 - service: OMDbMovieSearchService
-- state: LoadingState Enum
+- state: LoadingState Enum(empty, loading, loaded, error)
 - error: Error
+
 
 
 
