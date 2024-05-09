@@ -3,7 +3,10 @@ Displays a searchable list of movies based on an iput key using OMDb API
 
 
 # Tech Stack: Swift, SwiftUI
+
 # Architecture: MVVM
+
+# Deployment Target: iOS 15
 
 # Model:
 
@@ -84,8 +87,8 @@ Data
 
 
 Methods
- - getMovies
- - loadMoreData
+ - getMovies async
+ - loadMoreData 
 
 
 
