@@ -2,6 +2,9 @@
 Displays a searchable list of movies based on an iput key using OMDb API
 
 
+# Todo
+ - Sort movie list data
+
 # Tech Stack: Swift, SwiftUI
 
 # Architecture: MVVM
